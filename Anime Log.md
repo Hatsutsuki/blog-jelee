@@ -1,5 +1,7 @@
 ---
-tags: [Anime, Note]
+title: "Anime Log"
+updated: "2026-12-24 12:35"
+tags: ["Anime", "Note"]
 ---
 
 # **Anime Log**
@@ -12,6 +14,10 @@ tags: [Anime, Note]
 ## 2026
 
 ### Dec.
+
+23 Dec. 2026 Wed 22:07 《脑洞学生会！》 S1E11
+
+20 Dec. 2026 Sun 22:53 《脑洞学生会！》 S1E10
 
 19 Dec. 2026 Sat 23:08 《凡人修仙传》 S5E205
 
