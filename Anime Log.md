@@ -1,6 +1,6 @@
 ---
 title: "Anime Log"
-updated: "2026-12-24 12:35"
+updated: "2026-12-25 00:07"
 tags: ["Anime", "Note"]
 ---
 
@@ -14,6 +14,8 @@ tags: ["Anime", "Note"]
 ## 2026
 
 ### Dec.
+
+24 Dec. 2026 Thu 22:35 《紫罗兰永恒花园外传：永远与自动手记人偶》 #Movie
 
 23 Dec. 2026 Wed 22:07 《脑洞学生会！》 S1E11
 
