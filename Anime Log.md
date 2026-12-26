@@ -1,6 +1,6 @@
 ---
 title: "Anime Log"
-updated: "2026-12-25 00:07"
+updated: "2026-12-26 19:52"
 tags: ["Anime", "Note"]
 ---
 
@@ -14,6 +14,8 @@ tags: ["Anime", "Note"]
 ## 2026
 
 ### Dec.
+
+26 Dec. 2026 Sat 15:05 《凡人修仙传》 S5E206
 
 24 Dec. 2026 Thu 22:35 《紫罗兰永恒花园外传：永远与自动手记人偶》 #Movie
 
