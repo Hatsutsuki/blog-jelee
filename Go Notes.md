@@ -1,6 +1,7 @@
 ---
 title: "Go Notes"
 created: "2026-12-26 19:52"
+updated: "2026-12-27 19:10"
 tags: ["Go", "Note"]
 ---
 
@@ -137,6 +138,21 @@ var (
     name2 = "mary"
 )
 ```
+
+### 2.8 整型的使用细节
+
+- `fmt.Printf("%T", v)` 查看变量的数据类型。
+- `unsafe.Sizeof(v)` 返回变量占用的字节数，需要 `import "unsafe"`。
+
+```go
+var n1 = 100
+fmt.Printf("n1 的类型 %T\n", n1) // int
+
+var n2 int64 = 10
+fmt.Printf("n2 的类型 %T，占用字节数 %d\n", n2, unsafe.Sizeof(n2)) // int64 8
+```
+
+- 单引号表示一个字符，存的是它的 Unicode 码点（英文字母与 ASCII 相同），类型是 `rune`（即 `int32`），所以直接 `fmt.Println('a')` 会打印出对应的整数值 `97`。
 
 ## 3. 文件与包命名
 
